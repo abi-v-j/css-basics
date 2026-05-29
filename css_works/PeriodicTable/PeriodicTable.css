@@ -1,0 +1,33 @@
+.container {
+  display: flex;
+  height: 100vh;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.box {
+  width: 60px;
+  height: 60px;
+  border-radius: 5px;
+  margin: 3px;
+  box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+}
+.subContainer {
+  display: flex;
+  align-items: flex-end;
+}
+
+.section2 {
+  font-size: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.section1 {
+  margin: 2px;
+}
+
+.alkali_metals {
+  background-color: rgb(255, 0, 0);
+}
